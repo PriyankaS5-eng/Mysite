@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UNREAL VENTURES LLC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(to right, #0a1a44, #b30000);
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100%;
+      width: 220px;
+      background-color: rgba(0, 0, 0, 0.8);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      z-index: 1000;
+      padding-left: 20px; /* добавлен отступ слева внутри меню */
+   }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      margin: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff4d4d;
+    }
+
+    section {
+      height: 100vh;
+  padding: 60px;
+  padding-right: 280px; /* ⬅️ добавлен отступ справа */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+    h1, h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    p, li, label, input, textarea, button {
+      font-size: 20px;
+      line-height: 1.5;
+    }
+
+    .hero {
+      background: linear-gradient(to bottom, #0a1a44, #b30000);
+      position: relative;
+      text-align: left;
+    }
+
+    .hero img {
+      position: absolute;
+      bottom: 0;
+      right: 240px;
+      width: 400px;
+      clip-path: polygon(10% 0, 100% 0%, 90% 100%, 0% 100%);
+    }
+
+    .about, .services, .benefits, .process, .contact {
+      background-color: #0a1a44;
+    }
+
+    .services ul, .process ul, .benefits ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .services li, .process li, .benefits li {
+      margin-bottom: 20px;
+    }
+
+    .benefits {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .benefits .content {
+      width: 60%;
+    }
+
+    .benefits img {
+      width: 35%;
+      border-radius: 20px;
+      margin-left: 40px;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 5px;
+      font-size: 18px;
+    }
+
+    button {
+      background-color: #b30000;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    button:hover {
+      background-color: #ff4d4d;
+    }
+
+    .contact-info {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#benefits">Why Choose Us</a>
+    <a href="#process">Our Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <h1>UNREAL VENTURES LLC</h1>
+    <p>Empowering your business through expert financial, strategic, and operational consulting.  
+       We partner with you to drive growth, optimize performance, and navigate complexity in today’s dynamic economy.</p>
+    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Business Success">
+  </section>
+
+  <!-- About Us -->
+  <section class="about" id="about">
+    <h2>Who We Are</h2>
+    <p>UNREAL VENTURES LLC is a business consulting firm based in California, specializing in management strategy and financial advisory.  
+    Our mission is to equip companies with data-driven insights, smart strategies, and scalable solutions.  
+    With years of industry experience, we help organizations increase profitability, restructure operations, and improve leadership outcomes.  
+    From startups to established enterprises, we adapt our approach to match your business goals.  
+    At our core, we believe in integrity, innovation, and impact.</p>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <h2>What We Offer</h2>
+    <ul>
+      <li>
+        <strong>Strategic Business Consulting:</strong>  
+        We analyze your current operations and deliver actionable strategies to improve market position and performance.
+      </li>
+      <li>
+        <strong>Financial Planning & Analysis:</strong>  
+        From budgeting to forecasting, we provide robust financial models to support smart decision-making and growth.
+      </li>
+      <li>
+        <strong>Executive Advisory & Leadership Coaching:</strong>  
+        We guide C-level leaders through change management, team restructuring, and long-term vision development.
+      </li>
+    </ul>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="benefits" id="benefits">
+    <div class="content">
+      <h2>Why Clients Choose Unreal</h2>
+      <ul>
+        <li>
+          <strong>Tailored Solutions:</strong>  
+          We don’t do templates. Every recommendation is customized to your business, industry, and goals.
+        </li>
+        <li>
+          <strong>Experienced Experts:</strong>  
+          Our consultants bring decades of real-world corporate and financial experience to every engagement.
+        </li>
+        <li>
+          <strong>Results-Driven Approach:</strong>  
+          We focus on measurable results — increasing ROI, reducing inefficiencies, and unlocking long-term value.
+        </li>
+      </ul>
+    </div>
+    <img src="https://plus.unsplash.com/premium_photo-1670183858867-6e7f7ebc8d35?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTN8fEFkdmFudGFnZXN8ZW58MHx8MHx8fDA%3D" alt="Team">
+  </section>
+
+  <!-- Our Process -->
+  <section class="process" id="process">
+    <h2>How We Work</h2>
+    <ul>
+      <li>
+        <strong>1. Discovery & Analysis:</strong>  
+        We conduct a deep dive into your current operations, challenges, and goals to identify opportunities.
+      </li>
+      <li>
+        <strong>2. Strategy Development:</strong>  
+        Our team crafts a customized roadmap with solutions tailored to your objectives and timelines.
+      </li>
+      <li>
+        <strong>3. Implementation & Support:</strong>  
+        We partner through execution, monitor outcomes, and provide continuous support to ensure success.
+      </li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Let’s Work Together</h2>
+    <p>Interested in transforming your business? Reach out via email or fill out the form below.  
+    We’re ready to support your next big move with expertise, insight, and integrity.</p>
+
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Your Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+    <p><strong>Email:</strong> <a href="mailto:office@unrealventures.pro" style="color: #ff9999;">office@unrealventures.pro</a></p>
+    <p><strong>Address:</strong> 2910 S Archibald Ave Ste A, Ontario, CA 91761, United States</p>
+    </div>
+  </section>
+
+</body>
+</html>
